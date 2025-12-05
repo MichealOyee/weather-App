@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: url(a\ clean\ and\ modern\ w.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+#header{
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+}
+#header input{
+    padding: 10px 20px;
+    background-color: gray;
+    outline: none;
+    border: 2px solid gray;
+    color: white;
+}
+
+#header input::placeholder{
+    color: white;
+}
+
+.locate{
+    color: white;
+    font-size: 25px;
+    background-color: gray;
+    padding: 7px 7px 5px 8px;
+    border-radius: 50%;
+}
+
+#weather{
+    margin-top: 20px;
+}
+
+.cloud{
+    color: white;
+    font-size: 250px;
+}
+h1{
+    color: white;
+    font-size: 100px;
+}
+
+.detail{
+    color: white;
+    font-size: 50px;
+}
+
+span{
+    color: gray;
+}
+#locationInput{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    color: white;
+    margin-top: 20px;
+    font-size: 25px;
+    padding-bottom: 30px;
+}
+
+#locationInput i{
+    display: none;
+}
+
+@media (max-width: 576px) {
+    #header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #header input {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .locate {
+        font-size: 20px;
+        padding: 5px;
+    }
+
+    .cloud {
+        font-size: 150px;
+    }
+
+    h1 {
+        font-size: 60px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    #locationInput {
+        font-size: 18px;
+        gap: 10px;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+    #header input {
+        width: 70%;
+        font-size: 16px;
+    }
+
+    .cloud {
+        font-size: 200px;
+    }
+
+    h1 {
+        font-size: 80px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    #locationInput {
+        font-size: 20px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+    #header input {
+        width: 50%;
+        font-size: 18px;
+    }
+
+    .cloud {
+        font-size: 220px;
+    }
+
+    h1 {
+        font-size: 90px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    #locationInput {
+        font-size: 22px;
+    }
+}
+
+@media (min-width: 1201px) {
+    #header input {
+        width: 40%;
+        font-size: 20px;
+    }
+
+    .cloud {
+        font-size: 255px;
+    }
+
+    h1 {
+        font-size: 100px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    #locationInput {
+        font-size: 25px;
+    }
+}
